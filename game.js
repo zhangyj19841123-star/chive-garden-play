@@ -3694,10 +3694,21 @@ void main() {
       void main(){
         float aspect=viewport.x/viewport.y;
         float side=abs(screen.x-.5)*aspect;
-        float span=aspect<=1.?side:side<.32?side:.32+.18*(1.-exp(-5.55*(side-.32)));
-        vec2 tc=vec2(.5+sign(screen.x-.5)*span,screen.y);
+        vec2 tc=vec2(.5+(screen.x-.5)*aspect,screen.y);
         vec3 c=texture2D(plate,tc).rgb;
-        c*=1.-.56*smoothstep(.44,.8,side);float x=(screen.x-.5)*viewport.x*5.19/viewport.z;
+        if(side>.419){
+          // Extend across desktop / split-screen gutters with a defocused reflection.
+          vec2 edge=vec2(.5+sign(screen.x-.5)*(.5-abs(mod(side+.5,2.)-1.)),screen.y);
+          float softness=smoothstep(.419,.595,side);
+          vec3 farColor=vec3(0.);
+          for(int i=0;i<12;i++){
+            float a=float(i)*2.399963;
+            vec2 sampleUV=edge+vec2(cos(a),sin(a))*sqrt(float(i)+.5)*.008*softness;
+            farColor+=texture2D(plate,sampleUV).rgb;
+          }
+          c=mix(c,farColor/12.,softness)*(1.-.64*smoothstep(.42,.83,side));
+        }
+        float x=(screen.x-.5)*viewport.x*5.19/viewport.z;
         float y=(screen.y-1.+viewport.w)*viewport.y*5.19/viewport.z;
         float dx=x-clamp(floor(x+.5),-2.,2.);
         float ao=shadow(vec2(dx*2.82,(y+.026)*10.5));
