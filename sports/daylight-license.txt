@@ -1,0 +1,7 @@
+Spruit Sunrise, Greg Zaal / Poly Haven, CC0 1.0 Universal.
+https://polyhaven.com/a/spruit_sunrise
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+Original 1K Radiance HDR SHA-256 38199a31e945906f6778431e989256a92d9d78b0cfc0f902accad9f5244bf50f.
+Rotated and integrated into nine spherical harmonic coefficients and a
+128 x 64 high dynamic range reflection map with square-root encoding.
