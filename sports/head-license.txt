@@ -1,10 +1,9 @@
-Creative Commons Licence
-Infinite, 3D Head Scan by Lee Perry-Smith is licensed under a Creative Commons Attribution 3.0 Unported License.
-Based on a work at www.triplegangers.com.
-Permissions beyond the scope of this license may be available at http://www.ir-ltd.net/
-Please remember: Do what you want with the files, but always mention where you got them from...
-
-Source: https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/LeePerrySmith
-LeePerrySmith.glb and Map-COL.jpg
-CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
-Game adaptation: mesh packed with scalp anchors, shading, procedural hair, cape and interactive rotation added. No endorsement implied.
+Club customer model, based on CC0 1.0 art from the MakeHuman community.
+Base mesh hm08 and asian-male-young morph, MPFB2 revision 113dd36d0fc07068651ce4a9b12e9afd437e0f8e
+https://github.com/makehumancommunity/mpfb2/tree/113dd36d0fc07068651ce4a9b12e9afd437e0f8e/src/mpfb/data
+https://github.com/makehumancommunity/mpfb2/blob/113dd36d0fc07068651ce4a9b12e9afd437e0f8e/LICENSE.md#c-the-license-for-the-bundled-assets
+Material young_asian_male (young_lightskinned_male_diffuse3.png) from makehuman_system_assets, CC0.
+https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html
+Credits in the original data: Data Collection AB, Joel Palmius, Jonas Hauquier, 2020.
+https://creativecommons.org/publicdomain/zero/1.0/
+Extracted head and neck, reshaped mesh, packed UV atlas and scalp anchors. Added expressive face, eyes, cape, tools and hair. No MPFB application code included.
