@@ -2,6 +2,10 @@ Club UI outlines (modified subset, 1000 units per em)
 Source: Noto Sans CJK SC Bold 2.004, https://github.com/notofonts/noto-cjk/tree/main/Sans/OTF/SimplifiedChinese
 © 2014-2021 Adobe (http://www.adobe.com/).
 
+Garden Display outlines (modified subset)
+Source: Noto Serif CJK SC Black 2.003, https://github.com/notofonts/noto-cjk/tree/main/Serif/OTF/SimplifiedChinese
+© 2017-2024 Adobe (http://www.adobe.com/).
+
 This Font Software is licensed under the SIL Open Font License,
 Version 1.1.
 
