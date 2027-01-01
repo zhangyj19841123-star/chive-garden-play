@@ -7,3 +7,9 @@ https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.
 Credits in the original data: Data Collection AB, Joel Palmius, Jonas Hauquier, 2020.
 https://creativecommons.org/publicdomain/zero/1.0/
 Extracted head and neck, reshaped mesh, packed UV atlas and scalp anchors. Added expressive face, eyes, cape, tools and hair. No MPFB application code included.
+
+The customer uses a custom blend of head-square, head-fat-incr, head-round, chin-width-incr,
+left and right cheek volume, and 20 facial action targets (expression/units/asian).
+The bundled head, eye, brow, nose and mouth displacements are derived from the same
+MPFB2 CC0 asset collection at the revision above. See tools/pack-head.mjs for the list.
+The game uses original interaction-driven animation. It collects no camera data.
